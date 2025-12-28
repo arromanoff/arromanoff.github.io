@@ -13,16 +13,16 @@ tagline: Software engineer
 description: >-
   Alexander Romanov, Software engineer, blog
 
-url: "https://ajlekcahdp4.github.io"
+url: "https://techblog.alexanderromanov.tech"
 
 github:
-  username: ajlekcahdp4
+  username: arromanoff
 
 social:
   name: Alexander Romanov
   email: mrromanon@gmail.com
   links:
-    - https://github.com/ajlekcahdp4
+    - https://github.com/arromanoff
 
 pageviews:
   provider: goatcounter
