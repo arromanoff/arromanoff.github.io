@@ -1,4 +1,14 @@
-# Almost Practical Reflection: Formalizing Patterns in C++26
+---
+icon: fas fa-info-circle
+title: "Almost Practical Reflection: Formalizing Patterns in C++26"
+description: >-
+  This is the written version of my talk "Almost Practical Reflection" at C++ Russia 2026.
+author: alexander
+date: 2026-12-13 11:05:00 +0300
+categories: [C++, languages]
+tags: [cpp, languages]
+toc: true
+---
 
 Writing an Observer for one struct is easy. Writing one for twenty structs is easy too, but it starts to feel wasteful: the field names and types change, while most of the code stays the same. Type erasure has a similar story: first we write a wrapper around `print`, then an almost identical one around `log`, then another around `serialize`.
 
@@ -6,7 +16,6 @@ Templates have long allowed us to reuse algorithms. Static reflection in C++26 t
 
 This is the written version of my talk [“Almost Practical Reflection” at C++ Russia 2026 — recording on YouTube](https://youtu.be/M58nlv0lJr4). I've reorganized the material for reading, corrected the examples, and added explanations that didn't make it into the talk. If you prefer watching and listening, follow the link; here, we'll take our time working through the code. Familiarity with templates, `constexpr`, and smart pointers is enough to follow along.
 
-<cut />
 
 > **Standards update, November 2026.** The C++26 draft failed the ISO national bodies' DIS ballot, which closed on October 23. According to [Andreas Fertig's report](https://andreasfertig.com/blog/2026/11/cpp26-dis-failed-how-does-cpp-survive/), objections to the readiness of contracts were the reason. The path to adoption has not yet been determined. This doesn't prevent us from experimenting with reflection already implemented in GCC 16 and the experimental Bloomberg Clang/P2996. Support is not yet available in all compilers.
 
